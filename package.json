@@ -1,0 +1,8 @@
+{
+  "name": "alderstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight workflow runtime and API gateway",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.js" }
+}
