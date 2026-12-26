@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docs — Alderstack</title>
+  <meta name="description" content="Install and operate an Alderstack instance.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img src="/favicon.svg" alt=""> Alderstack</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/docs" aria-current="page">Docs</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap page">
+    <h1>Documentation</h1>
+    <p class="muted">A short path from a blank host to a working instance.</p>
+
+    <h2>Install</h2>
+    <p>Run the service with Node.js 22 or newer. Bind it to the port your platform provides, then place a reverse proxy in front if you terminate TLS elsewhere.</p>
+    <pre>alderstack serve --port 8080</pre>
+
+    <h2>Health</h2>
+    <p>Point your platform probe at the health path from your install notes. A healthy instance returns the plain text <code>ok</code>.</p>
+
+    <h2>Jobs</h2>
+    <p>Jobs are declared as named schedules. Each run writes a local status line with the start time, duration, and exit state. Failed runs retry with exponential backoff until the configured cap.</p>
+
+    <h2>Webhooks</h2>
+    <p>Inbound relays accept JSON payloads up to 1 MiB. Each delivery is stored, forwarded, and marked complete only after the worker returns a 2xx response.</p>
+
+    <h2>TLS</h2>
+    <p>Supply a certificate and key if this process should terminate HTTPS itself. Otherwise keep the listener on HTTP and let the platform or a local reverse proxy handle certificates.</p>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <div>© <span data-year>{{YEAR}}</span> Alderstack</div>
+      <div><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a></div>
+    </div>
+  </footer>
+  <script src="/assets/site.js"></script>
+</body>
+</html>
