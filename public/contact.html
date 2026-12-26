@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Alderstack</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img src="/favicon.svg" alt=""> Alderstack</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/docs">Docs</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/contact" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap page">
+    <h1>Contact</h1>
+    <p class="muted">Questions about a self-hosted install or an assisted setup. We reply on business days.</p>
+    <form method="post" action="/contact">
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" required>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+      <button type="submit">Send message</button>
+    </form>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <div>© <span data-year>{{YEAR}}</span> Alderstack</div>
+      <div><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a></div>
+    </div>
+  </footer>
+  <script src="/assets/site.js"></script>
+</body>
+</html>
