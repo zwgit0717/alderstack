@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alderstack — scheduled jobs and webhook relays</title>
+  <meta name="description" content="Alderstack runs scheduled jobs and webhook relays for small teams without a cluster.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><img src="/favicon.svg" alt=""> Alderstack</a>
+      <nav>
+        <a href="/" aria-current="page">Home</a>
+        <a href="/docs">Docs</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="kicker">Workflow runner</div>
+        <h1>Keep small automations running without standing up a cluster.</h1>
+        <p class="lede">Alderstack is a compact control plane for cron-style jobs, inbound webhooks, and quiet retries. Point a domain at a single instance and keep the rest of the stack ordinary.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/docs">Read the docs</a>
+          <a class="btn btn-ghost" href="/pricing">See pricing</a>
+        </div>
+      </div>
+      <aside class="panel">
+        <h2>What ships in a default install</h2>
+        <p class="muted">One process, a local job log, and HTTPS when you bring a certificate. No extra agents, no phone-home collector.</p>
+        <ul>
+          <li>HTTP health endpoint for your platform</li>
+          <li>Static documentation and policy pages</li>
+          <li>Webhook receiver with signed retries</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="grid-3">
+      <article class="panel">
+        <h3>Schedules</h3>
+        <p>Define jobs in a single file. Missed windows are recorded, then retried with a capped backoff so a noisy neighbor cannot stampede the queue.</p>
+      </article>
+      <article class="panel">
+        <h3>Relays</h3>
+        <p>Accept a webhook, persist the payload, and forward it to the worker you already run. Failed deliveries stay visible until they succeed or expire.</p>
+      </article>
+      <article class="panel">
+        <h3>Quiet defaults</h3>
+        <p>The public site is a normal set of pages. Operational endpoints stay small, and the process does not install a monitoring sidecar unless you add one.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <div>© <span data-year>{{YEAR}}</span> Alderstack</div>
+      <div>
+        <a href="/privacy">Privacy</a> ·
+        <a href="/terms">Terms</a> ·
+        <a href="/contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/site.js"></script>
+</body>
+</html>
